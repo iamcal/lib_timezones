@@ -12,9 +12,11 @@
 	# build our output blocks
 	#
 
+	# the probe dates are in mktime() order, with months from 1; Date.UTC() counts months from 0
 	$dates = '';
 	foreach ($timezones_probe_dates as $d){
-		$dates .= "\t\t\tkey_parts.push(-1 * new Date(Date.UTC({$d[5]}, {$d[3]}, {$d[4]}, {$d[0]}, {$d[1]}, {$d[2]}, 0)).getTimezoneOffset());\n";
+		$month = $d[3] - 1;
+		$dates .= "\t\t\tkey_parts.push(-1 * new Date(Date.UTC({$d[5]}, {$month}, {$d[4]}, {$d[0]}, {$d[1]}, {$d[2]}, 0)).getTimezoneOffset());\n";
 	}
 
 	$map_lines = array();
