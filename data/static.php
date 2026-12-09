@@ -51,8 +51,8 @@
 		array('(UTC-03:00) Araguaina',						'America/Fortaleza',		false,	'Brasilia Time',			null),
 		array('(UTC-03:00) Brasilia',						'America/Sao_Paulo',		true,	'Brasilia Time',			'Brasilia Summer Time'),
 		array('(UTC-03:00) Cayenne, Fortaleza',					'America/Cayenne',		false,	'French Guiana Time',			null), # also Brasilia Time
-		array('(UTC-03:00) City of Buenos Aires',				'America/Buenos_Aires',		true,	'Argentina Time',			null),
-		array('(UTC-03:00) Greenland',						'America/Godthab',		false,	'West Greenland Time',			'Western Greenland Summer Time'),
+		array('(UTC-03:00) City of Buenos Aires',				'America/Argentina/Buenos_Aires',	true,	'Argentina Time',			null),
+		array('(UTC-03:00) Greenland',						'America/Nuuk',			false,	'West Greenland Time',			'Western Greenland Summer Time'),
 		array('(UTC-03:00) Montevideo',						'America/Montevideo',		false,	'Uruguay Time',				'Uruguay Summer Time'),
 		array('(UTC-03:00) Saint Pierre and Miquelon',				'America/Miquelon',		false,	'Pierre & Miquelon Standard Time',	'Pierre & Miquelon Daylight Time'),
 		array('(UTC-03:00) Salvador',						'America/Bahia',		false,	'Brasilia Time',			'Brasilia Summer Time'),
@@ -99,10 +99,10 @@
 		array('(UTC+05:00) Islamabad, Karachi',					'Asia/Karachi',			false,	'Pakistan Standard Time',		null),
 		array('(UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi',		'Asia/Kolkata',			false,	'India Standard Time',			null),
 		array('(UTC+05:30) Sri Jayawardenepura',				'Asia/Colombo',			false,	'ISri Lanka Standard Time',		null), # matches India Standard Time since 2006
-		array('(UTC+05:45) Kathmandu',						'Asia/Katmandu',		false,	'Nepal Time',				null),
+		array('(UTC+05:45) Kathmandu',						'Asia/Kathmandu',		false,	'Nepal Time',				null),
 		array('(UTC+06:00) Astana',						'Asia/Almaty',			false,	'Alma-Ata Time',			null),
 		array('(UTC+06:00) Dhaka',						'Asia/Dhaka',			true,	'Bangladesh Standard Time',		null),
-		array('(UTC+06:30) Yangon (Rangoon)',					'Asia/Rangoon',			false,	'Myanmar Time',				null),
+		array('(UTC+06:30) Yangon (Rangoon)',					'Asia/Yangon',			false,	'Myanmar Time',				null),
 		array('(UTC+07:00) Novosibirsk',					'Asia/Novosibirsk',		false,	'Novosibirsk Time',			null), # RTZ5
 		array('(UTC+07:00) Bangkok, Hanoi, Jakarta',				'Asia/Bangkok',			false,	'Indochina Time',			null),
 		array('(UTC+07:00) Barnaul, Gorno-Altaysk',				'Asia/Barnaul',			false,	'Moscow Standard Time +4',		null),
@@ -172,6 +172,13 @@
 		"Australia/Sydney"	=> "Australia/Canberra",
 		"Pacific/Port_Moresby"	=> "Pacific/Guam",
 		"Asia/Kamchatka"	=> "Asia/Anadyr",
+
+		# choices we used to list under their old names, before they
+		# moved to tzdata-legacy on recent Ubuntu and Debian
+		"America/Buenos_Aires"	=> "America/Argentina/Buenos_Aires",
+		"America/Godthab"	=> "America/Nuuk",
+		"Asia/Katmandu"		=> "Asia/Kathmandu",
+		"Asia/Rangoon"		=> "Asia/Yangon",
 	);
 
 
