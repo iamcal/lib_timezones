@@ -11,5 +11,11 @@ describe("Simple", function(){
 
 		expect(timezones_get_canonical("Asia/Katmandu")).toBe("Asia/Kathmandu");
 	});
+
+	it("prefers the manual map over the automatic one", function(){
+
+		expect(timezones_get_canonical("Europe/Kyiv")).toBe("Europe/Helsinki");
+		expect(timezones_get_canonical("Asia/Shanghai")).toBe("Asia/Chongqing");
+	});
 });
 
