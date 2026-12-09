@@ -1,7 +1,7 @@
 <?php
 	include(__DIR__."/testmore.php");
 
-	plan(18);
+	plan(19);
 
 
 	#
@@ -58,4 +58,5 @@
 	is(timezones_label("Pacific/Midway"), "Samoa Standard Time", "timezones_label() works for a non-DST zone");
 	is(timezones_label("America/Anchorage", mktime(0,0,0,12,1,2015)), "Alaska Standard Time", "timezones_label() works during winter");
 	is(timezones_label("America/Anchorage", mktime(0,0,0,4,1,2015)), "Alaska Daylight Time", "timezones_label() works during summer");
+	is(timezones_label("Fake/Zone"), "", "timezones_label() returns nothing for a zone that isn't a choice");
 
