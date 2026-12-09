@@ -93,10 +93,14 @@ libraries as follows:
 To update to the latest version of the timezone DB:
 
     sudo apt-get update
-    sudo apt-get install tzdata
+    sudo apt-get install tzdata tzdata-legacy
     npm run build
 
 This will rebuild the data files, embedding the timezone DB version into the file.
+
+Recent Ubuntu and Debian releases put the old zone names (like `US/Eastern` and `Asia/Calcutta`)
+in the separate `tzdata-legacy` package. The build needs it to map those old names to our
+choices.
 
 
 ## Caveats

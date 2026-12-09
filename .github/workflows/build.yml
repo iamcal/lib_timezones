@@ -23,6 +23,11 @@ jobs:
         php-version: 8.0
         coverage: xdebug
 
+    # Ubuntu 26.04 (ubuntu-latest since October 2026) puts the old zone names, like US/Eastern
+    # and Asia/Calcutta, in tzdata-legacy. The build maps those names to our choices, so it
+    # needs them.
+    - run: sudo apt-get update && sudo apt-get install -y tzdata-legacy
+
     - run: npm install
     - run: npm run build
     - run: cp ./coverage/*/lcov.info ./coverage/
