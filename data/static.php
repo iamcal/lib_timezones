@@ -163,6 +163,7 @@
 		"Europe/Bucharest"	=> "Europe/Athens",
 		"Africa/Johannesburg"	=> "Africa/Harare",
 		"Europe/Kiev"		=> "Europe/Helsinki",
+		"Europe/Kyiv"		=> "Europe/Helsinki",
 		"Europe/Istanbul"	=> "Asia/Istanbul",
 		"Asia/Riyadh"		=> "Asia/Kuwait",
 		"Asia/Dubai"		=> "Asia/Muscat",
