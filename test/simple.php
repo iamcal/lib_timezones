@@ -1,7 +1,7 @@
 <?php
 	include(__DIR__."/testmore.php");
 
-	plan(13);
+	plan(17);
 
 
 	#
@@ -33,6 +33,21 @@
 	is(timezones_filter("America/Fort_Nelson"), "America/Phoenix", "filtering a fallback");
 	is(timezones_filter("Fake/Zone"), null, "filtering a bad ID - null");
 	is(timezones_filter("Fake/Zone", "wibble"), "wibble", "filtering a bad ID - default");
+
+
+	#
+	# choices we used to list under their old names
+	#
+
+	$renamed = array(
+		"America/Buenos_Aires"	=> "America/Argentina/Buenos_Aires",
+		"America/Godthab"	=> "America/Nuuk",
+		"Asia/Katmandu"		=> "Asia/Kathmandu",
+		"Asia/Rangoon"		=> "Asia/Yangon",
+	);
+	foreach ($renamed as $old => $new){
+		is(timezones_filter($old), $new, "filtering the old name {$old}");
+	}
 
 
 	#
